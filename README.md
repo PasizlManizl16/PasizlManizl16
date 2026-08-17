@@ -1,6 +1,6 @@
 # Harun Mehic
 
-Founder of HARUN.DEV.
+Founder of HARUN.DEV
 
 Building modern websites and web applications.
 
