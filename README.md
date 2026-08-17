@@ -1,13 +1,13 @@
 # Harun Mehic
 
-Founder of Nexx Studio.
+Founder of HARUN.DEV.
 
 Building modern websites and web applications.
 
 ## Current Projects
 
 - Nexx Trading Journal
-- Nexx Studio
+- HARUN.DEV
 - Business Websites
 - Internal Business Tools
 
@@ -18,7 +18,6 @@ Building modern websites and web applications.
 - Supabase
 - PostgreSQL
 - Tailwind CSS
-- Vercel
 
 ## Focus
 
